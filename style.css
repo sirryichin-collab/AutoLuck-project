@@ -1,0 +1,78 @@
+.form-control-dark {
+    border-color: var(--bs-gray);
+}
+
+.form-control-dark:focus {
+    border-color: #fff;
+    box-shadow: 0 0 0 .25rem rgba(255, 255, 255, .25);
+}
+
+.text-small {
+    font-size: 85%;
+}
+
+.dropdown-toggle:not(:focus) {
+    outline: 0;
+}
+
+/* to make the placeholder font colour to be grey*/
+.form-control::placeholder {
+    color: #6c757d !important;
+    /* Standard Grey Color */
+    opacity: 1;
+}
+
+.form-control {
+    color: white !important;
+}
+
+/* to make button black */
+.btn-primary {
+    background-color: Black;
+    border-color: black;
+}
+
+/* to force the input font color for each input in the form to be black */
+.form-control {
+    color: #000000 !important;
+
+    background-color: #ffffff !important;
+
+}
+
+@media (min-width: 992px) {
+    .rounded-lg-3 {
+        border-radius: .3rem;
+    }
+}
+
+/* for the themed grid columns */
+.themed-grid-col {
+    padding-top: .75rem;
+    padding-bottom: .75rem;
+    background-color: rgba(112.520718, 44.062154, 249.437846, .15);
+    border: 1px solid rgba(112.520718, 44.062154, 249.437846, .3);
+}
+
+.themed-container {
+    padding: .75rem;
+    margin-bottom: 1.5rem;
+    background-color: rgba(112.520718, 44.062154, 249.437846, .15);
+    border: 1px solid rgba(112.520718, 44.062154, 249.437846, .3);
+}
+
+img {
+    /* mmake every image corner to be rounder and has shadows */
+    box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+}
+
+
+
+/*to make the images zoom in a little when the mouse hover over them with a speed of 0.3s */
+.img-fluid:hover,
+.card-img-top:hover,
+.rounded-circle:hover {
+    transition: transform 0.3s;
+    transform: scale(1.05);
+}

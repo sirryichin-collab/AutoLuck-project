@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoLuck</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+    <link href="style.css" rel="stylesheet" />
+    <style>
+        .b-example-divider {
+            width: 100%;
+            height: 3rem;
+            background-color: #0000001a;
+            border: solid rgba(0, 0, 0, 0.15);
+            border-width: 1px 0;
+            box-shadow:
+                inset 0 0.5em 1.5em #0000001a,
+                inset 0 0.125em 0.5em #00000026;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="p-3 text-bg-dark">
+        <div class="container">
+            <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start">
+                <a href="Images/Image logo.jpg"
+                    class="d-flex align-items-center mb-2 mb-lg-0 text-white text-decoration-none">
+                    <img class="bi me-2" src="Images/Image logo.jpg" width="40" height="32" role="img"
+                        aria-label="Bootstrap">
+                </a>
+                <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0">
+                    <li><a href="Index.html" class="nav-link px-2 text-secondary">Home</a></li>
+                    <li><a href="About Us.html" class="nav-link px-2 text-white">About Us</a></li>
+                    <li><a href="Services.html" class="nav-link px-2 text-white">Services</a></li>
+                    <li><a href="Pricing.html" class="nav-link px-2 text-white">Pricing</a></li>
+                    <li><a href="Book Appointment.html" class="nav-link px-2 text-white">Book Appointment</a></li>
+                    <li><a href="Our Team.html" class="nav-link px-2 text-white">Our Team</a></li>
+                    <li><a href="Parts Inventory.html" class="nav-link px-2 text-white">Parts Inventory</a></li>
+                    <li><a href="Service History.html" class="nav-link px-2 text-white">Service History</a></li>
+                    <li><a href="My Cart.html" class="nav-link px-2 text-white">My Cart</a></li>
+                    <li><a href="Contact Us.html" class="nav-link px-2 text-white">Contact Us</a></li>
+
+                </ul>
+                <form class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-3" role="search">
+                    <input type="search" id="partSearch" onkeyup="filterParts()"
+                        class="form-control form-control-dark text-bg-dark" placeholder="Search..."
+                        aria-label="Search" />
+                </form>
+
+            </div>
+        </div>
+    </header>
+    <div class="album py-5 bg-body-tertiary">
+        <div class="container">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3" id="partsList">
+                <div class="col">
+                    <div class="card shadow-sm">
+                        <img class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" src="Images/Bosch Car Battery.jpg">
+                        <div class="card-body">
+                            <p class="card-text">
+                                Bosch Car Battery(Maintenance Free) - Reliable starting power for all weather
+                                conditions.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Know more
+                                    </button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Add to cart
+                                    </button>
+                                </div>
+                                <small class="text-body-secondary">RM 250.00</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm">
+                        <img class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" src="Images/Shell Helix Ultra 5W-40 (4L).webp">
+                        <div class="card-body">
+                            <p class="card-text">
+                                Shell Helix Ultra 5W-40 (4L) - Fully synthetic motor oil for ultimate engine protection
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Know more
+                                    </button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Add to cart
+                                    </button>
+                                </div>
+                                <small class="text-body-secondary">RM 180.00</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm">
+                        <img class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" src="Images/Brembo Brake Pads (Front Pair).webp">
+                        <div class="card-body">
+                            <p class="card-text">
+                                Brembo Brake Pads (Front Pair) - High-performance ceramic pads for superior stopping
+                                power.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Know more
+                                    </button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Add to cart
+                                    </button>
+                                </div>
+                                <small class="text-body-secondary">RM 120.00</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm">
+                        <img class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" src="Images/Michelin Primacy 4 Tire (15 inch).png">
+                        <div class="card-body">
+                            <p class="card-text">
+                                Michelin Primacy 4 Tire (15 inch) - Safety and longevity for daily driving.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Know more
+                                    </button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Add to cart
+                                    </button>
+                                </div>
+                                <small class="text-body-secondary">RM 280.00</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm">
+                        <img class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" src="Images/Denso Air Filter.webp">
+                        <div class="card-body">
+                            <p class="card-text">
+                                Denso Air Filter - Clean air for your engine, improving fuel efficiency.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Know more
+                                    </button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Add to cart
+                                    </button>
+                                </div>
+                                <small class="text-body-secondary">RM 35.00</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm">
+                        <img class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" src="Images/NGK Spark Plugs (Set of 4).webp">
+                        <div class="card-body">
+                            <p class="card-text">
+                                NGK Spark Plugs (Set of 4) - Optimizes ignition for better acceleration.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Know more
+                                    </button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Add to cart
+                                    </button>
+                                </div>
+                                <small class="text-body-secondary">RM 60.00</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm">
+                        <img class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" src="Images/Silicone Wiper Blades (Pair).jpg">
+                        <div class="card-body">
+                            <p class="card-text">
+                                Silicone Wiper Blades (Pair) - Streak-free wiping performance during heavy rain.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Know more
+                                    </button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Add to cart
+                                    </button>
+                                </div>
+                                <small class="text-body-secondary">RM 25.00</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm">
+                        <img class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" src="Images/Philips LED Headlight Bulbs.webp">
+                        <div class="card-body">
+                            <p class="card-text">
+                                Philips LED Headlight Bulbs - 200% brighter than standard halogen bulbs.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Know more
+                                    </button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Add to cart
+                                    </button>
+                                </div>
+                                <small class="text-body-secondary">RM 150.00</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card shadow-sm">
+                        <img class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice"
+                            role="img" width="100%" src="Images/KYB Shock Absorber (Rear).webp">
+                        <div class="card-body">
+                            <p class="card-text">
+                                KYB Shock Absorber (Rear) - Restores smooth handling and ride comfort.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Know more
+                                    </button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">
+                                        Add to cart
+                                    </button>
+                                </div>
+                                <small class="text-body-secondary">RM 190.00</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 ">
+        <div class="col-md-4 d-flex align-items-center">
+            <a href="Image logo.jpg" class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1"
+                aria-label="Bootstrap">
+                <img src="Images/Image logo.jpg" class="bi" width="30" height="24" aria-hidden="true">
+            </a>
+            <span class="mb-3 mb-md-0 text-body-secondary">&copy; 2025 Company, Inc</span>
+        </div>
+        <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+            <li class="ms-3">
+                <a class="text-body-secondary" href="https://www.instagram.com/" aria-label="Instagram"><img
+                        src="Images/Instagram image.png" class="bi" width="24" height="24" aria-hidden="true">
+                </a>
+            </li>
+            <li class="ms-3">
+                <a class="text-body-secondary" href="https://www.facebook.com/" aria-label="Facebook"><img
+                        src="Images/Facebook image.webp" class="bi" width="24" height="24">
+
+                </a>
+            </li>
+        </ul>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

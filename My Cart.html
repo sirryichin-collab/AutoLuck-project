@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoLuck</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+    <link href="style.css" rel="stylesheet" />
+    <style>
+        .b-example-divider {
+            width: 100%;
+            height: 3rem;
+            background-color: #0000001a;
+            border: solid rgba(0, 0, 0, 0.15);
+            border-width: 1px 0;
+            box-shadow:
+                inset 0 0.5em 1.5em #0000001a,
+                inset 0 0.125em 0.5em #00000026;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="p-3 text-bg-dark">
+        <div class="container">
+            <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start">
+                <a href="Images/Image logo.jpg"
+                    class="d-flex align-items-center mb-2 mb-lg-0 text-white text-decoration-none">
+                    <img class="bi me-2" src="Images/Image logo.jpg" width="40" height="32" role="img"
+                        aria-label="Bootstrap">
+                </a>
+                <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0">
+                    <li><a href="Index.html" class="nav-link px-2 text-secondary">Home</a></li>
+                    <li><a href="About Us.html" class="nav-link px-2 text-white">About Us</a></li>
+                    <li><a href="Services.html" class="nav-link px-2 text-white">Services</a></li>
+                    <li><a href="Pricing.html" class="nav-link px-2 text-white">Pricing</a></li>
+                    <li><a href="Book Appointment.html" class="nav-link px-2 text-white">Book Appointment</a></li>
+                    <li><a href="Our Team.html" class="nav-link px-2 text-white">Our Team</a></li>
+                    <li><a href="Parts Inventory.html" class="nav-link px-2 text-white">Parts Inventory</a></li>
+                    <li><a href="Service History.html" class="nav-link px-2 text-white">Service History</a></li>
+                    <li><a href="My Cart.html" class="nav-link px-2 text-white">My Cart</a></li>
+                    <li><a href="Contact Us.html" class="nav-link px-2 text-white">Contact Us</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <br>
+        <br>
+        <h1 class="h2">Checkout form</h1>
+        <p class="lead">
+            Below is an example form built entirely with Bootstrap’s form
+            controls. Each required form group has a validation state that can
+            be triggered by attempting to submit the form without completing it.
+        </p>
+    </div>
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-md-5 col-lg-4 order-md-last">
+                <h4 class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="text-primary">Your cart</span>
+
+                </h4>
+                <ul class="list-group mb-3">
+                    <li class="list-group-item d-flex justify-content-between lh-sm align-items-center">
+                        <div>
+                            <h6 class="my-0">Bosch Car Battery</h6>
+                            <small class="text-body-secondary">RM 250 per unit</small>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <span class="me-2"><small>Qty:</small></span>
+                            <input type="number" id="qty1" value="1" min="0" class="form-control form-control-sm"
+                                style="width: 60px;" onchange="calculateTotal()">
+                        </div>
+                    </li>
+
+                    <li class="list-group-item d-flex justify-content-between lh-sm align-items-center">
+                        <div>
+                            <h6 class="my-0">Shell Helix Ultra Oil</h6>
+                            <small class="text-body-secondary">RM 180 per unit</small>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <span class="me-2"><small>Qty:</small></span>
+                            <input type="number" id="qty2" value="1" min="0" class="form-control form-control-sm"
+                                style="width: 60px;" onchange="calculateTotal()">
+                        </div>
+                    </li>
+
+                    <li class="list-group-item d-flex justify-content-between lh-sm align-items-center">
+                        <div>
+                            <h6 class="my-0">Oil Filter</h6>
+                            <small class="text-body-secondary">RM 30 per unit</small>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <span class="me-2"><small>Qty:</small></span>
+                            <input type="number" id="qty3" value="1" min="0" class="form-control form-control-sm"
+                                style="width: 60px;" onchange="calculateTotal()">
+                        </div>
+                    </li>
+
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Total (MYR)</span>
+                        <strong id="finalTotal">RM 440</strong>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-7 col-lg-8">
+                <h4 class="mb-3">Customer And Delivery Details</h4>
+                <form class="needs-validation" novalidate>
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <label for="firstName" class="form-label">First name</label>
+                            <input type="text" class="form-control" id="firstName" placeholder="" value="" required />
+                            <div class="invalid-feedback">
+                                Valid first name is required.
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <label for="lastName" class="form-label">Last name</label>
+                            <input type="text" class="form-control" id="lastName" placeholder="" value="" required />
+                            <div class="invalid-feedback">
+                                Valid last name is required.
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <div class="input-group has-validation">
+                                <span class="input-group-text">+60</span>
+                                <input type="text" class="form-control" id="phone" placeholder="12-3456789" required />
+                                <div class="invalid-feedback">
+                                    Your phone number is required.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <label for="email" class="form-label">Email
+                                <span class="text-body-secondary">(Optional)</span></label>
+                            <input type="email" class="form-control" id="email" placeholder="you@example.com" />
+                            <div class="invalid-feedback">
+                                Please enter a valid email address for shipping updates.
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <label for="address" class="form-label">Delivery Address</label>
+                            <input type="text" class="form-control" id="address" placeholder="1234 Main St" required />
+                            <div class="invalid-feedback">
+                                Please enter your shipping address.
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <label for="address2" class="form-label">Address 2
+                                <span class="text-body-secondary">(Optional)</span></label>
+                            <input type="text" class="form-control" id="address2" placeholder="Apartment or suite" />
+                        </div>
+                        <div class="col-md-5">
+                            <label for="country" class="form-label">Country</label>
+                            <select class="form-select" id="country" required>
+                                <option value="">Choose...</option>
+                                <option>Malaysia</option>
+                            </select>
+                            <div class="invalid-feedback">
+                                Please select a valid country.
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="state" class="form-label">State</label>
+                            <select class="form-select" id="state" required>
+                                <option value="">Choose...</option>
+                                <option>Johor</option>
+                                <option>Kuala Lumpur</option>
+                                <option>Selangor</option>
+                                <option>Penang</option>
+                                <option>Sabah</option>
+                                <option>Sarawak</option>
+                                <option>Other</option>
+                            </select>
+                            <div class="invalid-feedback">
+                                Please provide a valid state.
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <label for="city" class="form-label">City</label>
+                            <input type="text" class="form-control" id="city" placeholder="Iskandar Puteri" required />
+                            <div class="invalid-feedback">City is required.</div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="postCode" class="form-label">Postcode</label>
+                        <input type="text" class="form-control" id="postCode" placeholder="79200" required>
+
+                    </div>
+                    <hr class="my-4" />
+                    <h4 class="mb-3">Payment Method</h4>
+                    <div class="my-3">
+                        <div class="form-check">
+                            <input id="credit" name="paymentMethod" type="radio" class="form-check-input" checked
+                                required />
+                            <label class="form-check-label" for="credit">Credit card</label>
+                        </div>
+                        <div class="form-check">
+                            <input id="debit" name="paymentMethod" type="radio" class="form-check-input" required />
+                            <label class="form-check-label" for="debit">Debit card</label>
+                        </div>
+                        <div class="form-check">
+                            <input id="Touch 'n Go eWallet" name="paymentMethod" type="radio" class="form-check-input"
+                                required />
+                            <label class="form-check-label" for="Touch 'n Go eWallet">Touch 'n Go eWallet</label>
+                        </div>
+                    </div>
+                    <div class="row gy-3">
+                        <div class="col-md-6">
+                            <label for="cc-name" class="form-label">Name on card</label>
+                            <input type="text" class="form-control" id="cc-name" placeholder="Your Name" required />
+                            <small class="text-body-secondary">Full name as displayed on card</small>
+
+                        </div>
+                        <div class="col-md-6">
+                            <label for="cc-number" class="form-label">Credit card number</label>
+                            <input type="text" class="form-control" id="cc-number" placeholder="0000 0000 0000 0000"
+                                required />
+
+                        </div>
+                        <div class="col-md-3">
+                            <label for="cc-expiration" class="form-label">Expiration</label>
+                            <input type="text" class="form-control" id="cc-expiration" placeholder="MM/YY" required />
+
+                        </div>
+                        <div class="col-md-3">
+                            <label for="cc-cvv" class="form-label">CVV</label>
+                            <input type="text" class="form-control" id="cc-cvv" placeholder="123" required />
+
+                        </div>
+                    </div>
+                    <hr class="my-4" />
+                    <button id="btnPlaceOrder" class="w-100 btn btn-primary btn-lg" type="button"
+                        onclick="validateCheckout()">
+                        Place Order
+                    </button>
+                    <br>
+                    <br>
+                    <a href="Parts Inventory.html" class="w-100 btn btn-secondary btn-lg mt-2">
+                        Back to Parts Inventory
+                    </a>
+                </form>
+            </div>
+        </div>
+    </div>
+    <br>
+    <br>
+    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 ">
+        <div class="col-md-4 d-flex align-items-center">
+            <a href="Image logo.jpg" class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1"
+                aria-label="Bootstrap">
+                <img src="Images/Image logo.jpg" class="bi" width="30" height="24" aria-hidden="true">
+            </a>
+            <span class="mb-3 mb-md-0 text-body-secondary">&copy; 2025 Company, Inc</span>
+        </div>
+        <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+            <li class="ms-3">
+                <a class="text-body-secondary" href="https://www.instagram.com/" aria-label="Instagram"><img
+                        src="Images/Instagram image.png" class="bi" width="24" height="24" aria-hidden="true">
+                </a>
+            </li>
+            <li class="ms-3">
+                <a class="text-body-secondary" href="https://www.facebook.com/" aria-label="Facebook"><img
+                        src="Images/Facebook image.webp" class="bi" width="24" height="24">
+
+                </a>
+            </li>
+        </ul>
+    </footer>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+
+</html>
